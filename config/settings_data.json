@@ -28,7 +28,7 @@
       },
       "2573364899785410738": {
         "type": "shopify://apps/appstle-pickup-delivery/blocks/appstle-pickup-delivery/019c428d-4002-7bca-8b91-511aae3fd0c9",
-        "disabled": false,
+        "disabled": true,
         "settings": {}
       }
     }
