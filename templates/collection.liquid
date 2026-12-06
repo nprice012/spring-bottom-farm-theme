@@ -23,6 +23,13 @@
             <img src="https://cdn.shopify.com/s/files/1/0773/6564/1406/collections/fresh-chicken-breast.png?v=1792028373" alt="Pasture-raised chicken from Spring Bottom Farm" loading="lazy">
             <span class="sbf-category-card-copy"><strong>Meat &amp; Freezer</strong><span>Chicken, beef shares and seasonal turkey</span><span class="sbf-category-link-label">Shop meat →</span></span>
           </a>
+          {% assign bundle_collection = collections['meat-bundle-boxes'] %}
+          {% if bundle_collection != blank and bundle_collection.image != blank %}
+            <a class="sbf-category-card" href="/collections/meat-bundle-boxes">
+              <img src="{{ bundle_collection.image | image_url: width: 800 }}" alt="Spring Bottom Farm meat bundle boxes" loading="lazy">
+              <span class="sbf-category-card-copy"><strong>Meat Bundle Boxes</strong><span>Curated farm-raised meat bundles for your freezer</span><span class="sbf-category-link-label">Shop bundles →</span></span>
+            </a>
+          {% endif %}
           <a class="sbf-category-card" href="/collections/flourish-ferment-co">
             <img src="https://cdn.shopify.com/s/files/1/0773/6564/1406/collections/flourish_ferment.webp?v=1792027560" alt="Flourish and Ferment artisan bakery products" loading="lazy">
             <span class="sbf-category-card-copy"><strong>Bread &amp; Bakery</strong><span>Flourish &amp; Ferment favorites</span><span class="sbf-category-link-label">Shop bakery →</span></span>
